@@ -1,0 +1,49 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+dist/
+build/
+
+# Env files — ignore ALL .env files everywhere except .env.example
+# Ignore any .env, .env.local, .env.staging, .env.* etc.
+*.env
+**/*.env
+.env.*
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dashboard-specific example exceptions
+!dashboard/.env.example
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Coverage / testing
+coverage/
+.nyc_output/
+
+# Terraform
+terraform/.terraform/
+terraform/.terraform.tfstate*
+terraform/terraform.tfstate
+terraform/terraform.tfstate.*
+terraform/.terraform.lock.hcl
+
+# Docker artifacts
+*.sqlite
+*.pid
+healthcare/client/public/assets/branding/FuRZQG5y-ijKNUAHNzslMN8YWdhbvWYCqGeomlGMcAjF0PtT67oO0_8nn8lzcFaYAaRPBja5-IysuNyjLfgqw16xAQFfY-Zdp0BYemcbKSTXbSzUH8wOE9wOoeppwEV05dD-ywZn3wZi_g4IipWq8UD9Bwc2wJHsnElkwqjpWw7KAPlMyrb3RObt1R9fg63gQ-UpQHPAXgOYVwVyiaX.webp
